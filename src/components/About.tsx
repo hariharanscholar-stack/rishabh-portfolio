@@ -61,7 +61,7 @@ export default function About() {
             className="relative"
           >
             <div className="aspect-[3/4] w-full max-w-md mx-auto rounded-3xl overflow-hidden glass-card relative group">
-              <img src="./profile.jpg" alt="Rishabh Kumar" className="absolute inset-0 w-full h-full object-cover z-10" />
+              <img src={`${import.meta.env.BASE_URL}profile.jpg`} alt="Rishabh Kumar" className="absolute inset-0 w-full h-full object-cover z-10" />
               {/* Subtle hover ripple */}
               <div className="absolute inset-0 bg-cyan-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700 z-20 pointer-events-none" />
             </div>
